@@ -1459,7 +1459,7 @@ void SegmentGenerator::ProcessSequencer(
       const float steps_param = parameters_[last_active].secondary;
       const float prob_param = parameters_[last_active].primary;
       advance_tm(
-          steps_param, prob_param,
+          tm_steps(steps_param), tm_prob(prob_param),
           (&segments_[last_active])->shift_register,
           (&segments_[last_active])->register_value,
           segments_[last_active].bipolar);
